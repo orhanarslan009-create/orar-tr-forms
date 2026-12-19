@@ -1,0 +1,1 @@
+const mesajInput = document.getElementById('mesaj');const currentCount = document.getElementById('currentCount');if (mesajInput && currentCount) {mesajInput.addEventListener('input', (e) => {const len = e.target.value.length;currentCount.textContent = len;if (len > 500) {currentCount.style.color = '#ef4444';} else {currentCount.style.color = '';}});}
